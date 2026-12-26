@@ -45,7 +45,13 @@ Hago aplicaciones web de principio a fin: interfaz, servidor, base de datos y pu
   </tr>
 </table>
 
-También hice [Cocinando en Movimiento](https://cocinandoenmovimiento.com/), una app Android en Kotlin y Jetpack Compose para un negocio de catering.
+### Cocinando en Movimiento
+
+![Catálogo, comparador de paquetes y panel del negocio](img/cocinando-en-movimiento.png)
+
+Dos apps Android para un [negocio de catering](https://cocinandoenmovimiento.com/), hechas en equipo: los clientes arman su evento y piden una cotización, y el negocio la recibe en su panel. Trabajé sobre todo en la app de clientes, donde hice el comparador de paquetes y el seguimiento de cotizaciones.
+
+<sub>Kotlin · Jetpack Compose · Firebase</sub>
 
 ## Problemas que resolví
 
